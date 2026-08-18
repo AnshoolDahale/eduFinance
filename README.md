@@ -157,19 +157,5 @@ src/
 
 ---
 
-## Author
 
-Devesh Reddy
-
-B.Tech Computer Science Engineering
-PES University
-
----
-
-## Research Areas
-
-* Explainable AI (XAI)
-* Agentic AI Systems
-* Financial Risk Assessment
-* Workflow Automation
 * Intelligent Decision Support Systems
